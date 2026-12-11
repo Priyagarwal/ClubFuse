@@ -1,4 +1,4 @@
-# ClubFuse – CSD052
+# ClubFuse
 
 **A Centralized Platform for Club Management and Event Registration at Banasthali Vidyapith**
 
@@ -311,13 +311,4 @@ The frontend runs on `http://localhost:5173`.
 
 ---
 
-## Team
 
-**Team ClubFuse – CSD052** (Banasthali Vidyapith)
-
-| Name | Roll No. | Student ID | Role |
-| :--- | :--- | :--- | :--- |
-| **Priya Agarwal** | 2316510 | BTBTC23275 | Team Leader |
-| **Muskan Chhipa** | 2316474 | BTBTC23142 | Team Member |
-| **Nandini Gupta** | 2316477 | BTBTC23304 | Team Member |
-| **Priyanshi Kalra** | 2316515 | BTBTC23309 | Team Member |
